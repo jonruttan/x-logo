@@ -19,7 +19,7 @@ terms are in x-lang's
 
 ## Status
 
-Paired with x-lang v0.61.0, the release `bundle.xon` declares. The spec suite
+Paired with x-lang v0.68.0, the release `bundle.xon` declares. The spec suite
 is green; one terminal test, `t03-cancel-empty-prompt`, is a recorded
 failure in `tests/tty/known-fail.txt`.
 
@@ -73,9 +73,9 @@ described under [File Loading](#file-loading).
 
 ## Requirements
 
-**x-lang v0.61.0**, declared in [`bundle.xon`](bundle.xon). That release is the
-first where `Socket tcp-listen` takes a list of candidate ports, which the
-viewer binds through.
+**x-lang v0.68.0**, declared in [`bundle.xon`](bundle.xon). The viewer binds
+through `Socket tcp-listen` taking a list of candidate ports, which it has
+done since v0.61.0.
 
 **radon**, and that is read off the imports rather than chosen: `x/sys/socket`
 serves the viewer, `x/sys/file` backs the bytecode stream and `LOAD`, and
